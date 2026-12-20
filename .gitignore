@@ -1,0 +1,24 @@
+# npm и результаты сборки
+**/node_modules/
+**/dist/
+
+# Maven и Java
+**/target/
+*.class
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+
+# Логи и временные файлы
+*.log
+logs/
+
+# Операционная система
+.DS_Store
+Thumbs.db

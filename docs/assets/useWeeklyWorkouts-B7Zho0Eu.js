@@ -1,0 +1,1 @@
+import{n as e,s as t}from"./index-JPtGigTK.js";function n(){let n=e();return{weeklyWorkouts:t(()=>{let e=new Date,t=new Date(e),r=(e.getDay()+6)%7;return t.setDate(e.getDate()-r),t.setHours(0,0,0,0),n.workouts.filter(n=>{let r=new Date(`${n.date}T00:00:00`);return r>=t&&r<=e}).length})}}export{n as t};
